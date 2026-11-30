@@ -1,0 +1,236 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={The Null Covering Number and Independent Sets in Rayless Ordinal Graphs},
+  pdfauthor={Atharva Mate}
+}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\cov}{\operatorname{cov}}
+\newcommand{\otp}{\operatorname{otp}}
+\newcommand{\Null}{\mathcal N}
+\newcommand{\domnum}{\mathfrak d}
+\newcommand{\threshold}{\omega_1^{\omega+2}}
+\title{The Null Covering Number and\\ Independent Sets in Rayless Ordinal Graphs}
+\author{\normalsize Atharva Mate}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let \(P(\alpha)\) assert that every graph on \(\alpha\) with no one-way infinite simple path has an independent set of inherited order type \(\alpha\). We prove that \(P(\alpha)\) holds for every limit ordinal \(\alpha\) of cardinality strictly below \(\cov(\Null)\). The proof constructs a random antichain of a fixed rooted forest and uses countable unions in the measure algebra to certify its order type. In the model obtained by adding \(\aleph_2\) random reals over CH, the result gives \(P(\threshold)\) together with \(\domnum=\aleph_1\). Combined with the Baumgartner--Larson counterexample under diamond, this separates the existence of a short dominating scale from the truth of \(P(\threshold)\).
+\end{abstract}
+
+\section{Statements and context}
+
+All graphs are simple and undirected. A \emph{ray} is a sequence \((v_n)_{n<\omega}\) of distinct vertices with an edge between \(v_n\) and \(v_{n+1}\) for each \(n\). A graph is \emph{rayless} if it contains no ray. A set of vertices is independent if no two distinct members are adjacent. For an ordinal \(\alpha\), let \(P(\alpha)\) mean that every rayless graph on vertex set \(\alpha\) has an independent set \(A\subseteq\alpha\) with \(\otp(A)=\alpha\). The notation \(\otp\) always denotes the order inherited from the ambient well-order. We use ordinary ordinal addition, multiplication, and exponentiation.
+
+Let \(2^\omega\) carry the fair-coin product probability \(\mu\). The null ideal \(\Null\) consists of all subsets of Borel \(\mu\)-null sets. Its covering number \(\cov(\Null)\) is the least size of a family from \(\Null\) whose union equals \(2^\omega\).
+
+\begin{theorem}\label{thm:main}
+If \(\alpha\) is a limit ordinal and \(|\alpha|<\cov(\Null)\), then \(P(\alpha)\) holds. In particular, \(\cov(\Null)>\aleph_1\) gives \(P(\alpha)\) for every limit ordinal \(\alpha<\omega_2\).
+\end{theorem}
+
+For \(f,g\in\omega^\omega\), write \(f\leq^*g\) if \(f(n)\leq g(n)\) for all sufficiently large \(n\). The dominating number \(\domnum\) is the least size of a cofinal family for \(\leq^*\). A \emph{short scale} here means a \(\leq^*\)-increasing, cofinal sequence in \(\omega^\omega\) of length \(\omega_1\).
+
+The continuum hypothesis, denoted by CH, is \(2^{\aleph_0}=\aleph_1\). A subset of \(\omega_1\) is \emph{club} if it is closed under limits below \(\omega_1\) and unbounded there, and it is \emph{stationary} if it meets every club. Jensen's \(\Diamond_{\omega_1}\) asserts the existence of sets \(D_\xi\subseteq\xi\) for \(\xi<\omega_1\) such that for every \(X\subseteq\omega_1\), the set of \(\xi\) with \(D_\xi=X\cap\xi\) is stationary.
+
+\begin{corollary}\label{cor:scale}
+Relative to the consistency of ZFC, both \(P(\threshold)\) and its negation are consistent with the existence of a short scale. In the positive model, all limit ordinals below \(\omega_2\) satisfy \(P\).
+\end{corollary}
+
+The ordinal \(\threshold\) is the first limit ordinal beyond the positive ZFC range of Erd\H{o}s, Hajnal, and Milner~\cite[Theorem~7]{ehm}. Larson~\cite{larson86} proved the positive relation there in the absence of a short scale. Baumgartner and Larson~\cite{bl90} proved the negative relation there under Jensen's \(\Diamond_{\omega_1}\). Larson's positive theorem under Martin's axiom applies to limit ordinals below the continuum regarded as an initial ordinal~\cite{larson90}. Theorem~\ref{thm:main} gives a null covering criterion and Corollary~\ref{cor:scale} shows that it can apply at \(\threshold\) in the presence of a short scale. Larson also asked whether CH alone decides this case~\cite{larson06}.
+
+\section{Rooted forests and ordinal arithmetic}
+
+A rooted graph-theoretic tree orders its vertices by ancestry from the root. The depth of a vertex is its distance from the root, a natural number. An antichain is a set whose distinct members are incomparable in the ancestor order. A rooted forest is a disjoint union of such trees.
+
+\begin{lemma}\label{lem:forest}
+Every rayless graph has a rooted spanning forest with no infinite branch in which the endpoints of every edge are comparable. The graph joining all distinct comparable pairs in any rooted forest with no infinite branch is rayless.
+\end{lemma}
+
+\begin{proof}
+Work in one connected component and fix a root. Call a rooted subtree normal if every graph path between two vertices of the subtree with interior outside the subtree has comparable endpoints. Unions of chains of normal subtrees rooted at the fixed vertex are normal. Indeed, the two endpoints occur together in a member of the chain, and their root paths are preserved in the union. By Zorn's lemma take a maximal normal subtree \(T\). If \(T\) misses a component \(C\) of the subgraph outside it, the neighbors of \(C\) in \(T\) form a nonempty chain. For any two such neighbors there is a path through \(C\), which gives comparability. The chain is finite, since an infinite ancestor chain would give a ray in the original graph. Let \(t\) be its greatest element. Attach to \(t\) one vertex \(x\in C\) adjacent to it. Any path from \(x\) to an old vertex with interior outside the enlarged subtree terminates at a neighbor of \(C\) in \(T\), hence at an ancestor of \(x\). Old pairs retain their normality. This contradicts maximality and proves that \(T\) spans. Take the union of these trees across the components.
+
+In the comparability graph of a rooted forest a ray would stay in one tree. A tail avoiding the root would stay in a single child subtree because different child subtrees have no comparability edges. Repeating this argument would give an infinite branch of the forest.
+\end{proof}
+
+\begin{lemma}\label{lem:ordinal}
+Let \(\tau=\omega^\gamma\) with \(\gamma>0\).
+\begin{enumerate}
+\item In any finite partition of a set of type \(\tau\), some part has type \(\tau\).
+\item A set of type \(\tau\) can be split into \(q\) disjoint sets of type \(\tau\) for any positive integer \(q\).
+\item If \(\gamma\) is a limit and \((\gamma_i)_{i<\lambda}\) is strictly increasing and cofinal in \(\gamma\), with \(\lambda=\operatorname{cf}\gamma\), then \(\sum_{i<\lambda}\omega^{\gamma_i}=\omega^\gamma\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For the first assertion use induction on \(\gamma\), starting with the singleton \(\omega^0\). At a successor exponent, partition into \(\omega\) consecutive blocks of the preceding power and choose a full-type part in each block. Some part wins in infinitely many blocks. At a limit exponent use the blocks of the third assertion and choose a winning part on a cofinal set of indices, which exists since the partition is finite. For the second assertion, a nonzero limit ordinal is a left multiple of \(\omega\). Partition its successive blocks of type \(\omega\) into \(q\) infinite pieces per block and unite equal-index pieces across the blocks. For the third assertion, \(\omega^\gamma\) is additively indecomposable and \(\operatorname{cf}(\omega^\gamma)=\lambda\). The latter identity follows by continuity of exponentiation and the cofinality of the powers below \(\gamma\). Thus every proper partial sum is below \(\omega^\gamma\), by induction using additive indecomposability at successors and cofinality at limits. The summands themselves are cofinal in \(\omega^\gamma\), giving equality.
+\end{proof}
+
+\section{A probability estimate for ordinal blocks}
+
+We use certificates of the following form. A positive Borel set \(D\) and a family \(\mathcal E\) of Borel null sets certify a property of an outcome \(x\) if the property holds for every \(x\in D\setminus\bigcup\mathcal E\). In particular, we do not need the property being certified to be measurable.
+
+\begin{lemma}[Essential tail unions]\label{lem:tail}
+Let \(\lambda\) be an infinite limit ordinal, and let \(D_i\subseteq 2^\omega\) be Borel with \(\mu(D_i)\geq\epsilon>0\) for \(i<\lambda\). There is a Borel \(D\) with \(\mu(D)\geq\epsilon\) and a family \(\mathcal E\) of at most \(|\lambda|\) Borel null sets such that each \(x\in D\setminus\bigcup\mathcal E\) belongs to \(D_i\) for unboundedly many \(i<\lambda\).
+\end{lemma}
+
+\begin{proof}
+For \(\xi<\lambda\), take the supremum of the measures of countable subunions of \(\{D_i:i\geq\xi\}\). Choose countably many subunions approaching this supremum, and let \(U_\xi\) be their union. This is still a countable subunion, realizes the supremum, and contains each \(D_i\) for \(i\geq\xi\) modulo a null set. Otherwise adjoining that \(D_i\) would increase its measure. Hence \(U_\eta\subseteq U_\xi\) modulo null sets for \(\xi\leq\eta\), by countable subadditivity.
+
+Put \(t=\inf_{\xi<\lambda}\mu(U_\xi)\). Each \(U_\xi\) contains \(D_\xi\) modulo a null set, so \(t\geq\epsilon\). Choose indices with measures tending to \(t\) and replace each index by the maximum of the indices chosen up to that point. Since the measures are nonincreasing in \(\xi\), the resulting indices \(\xi_n\) are nondecreasing and still satisfy \(\mu(U_{\xi_n})\to t\). For \(D=\bigcap_n U_{\xi_n}\), continuity from above on the finite intersections gives \(\mu(D)=t\), since each finite intersection agrees modulo null sets with its smallest member. For \(\xi\leq\xi_n\) for some \(n\), the set \(D\setminus U_\xi\) is null by the almost-everywhere inclusion \(U_{\xi_n}\subseteq U_\xi\). If \(\xi\) exceeds every \(\xi_n\), then \(U_\xi\subseteq D\) modulo null sets by countable subadditivity. In that case \(\mu(U_\xi)\geq t=\mu(D)\) forces \(D\setminus U_\xi\) to be null as well. Take these Borel differences as the exceptions. An outcome in \(D\) avoiding them belongs to a member of the actual countable subunion of each tail.
+\end{proof}
+
+\begin{lemma}\label{lem:random-uncountable}
+Fix a rooted forest on a well-order with no infinite branch. There is a map \(x\mapsto A(x)\) from \(2^\omega\) to its antichains such that each convex interval \(J\) of type \(\omega_1\) has a clopen certificate of measure at least \(1/2\) for \(\otp(A(x)\cap J)=\omega_1\), with no exceptions.
+\end{lemma}
+
+\begin{proof}
+At stage \(d<\omega\), list the remaining vertices of depth \(d\) in their inherited order. Split that list into consecutive blocks of type \(\omega\) and a possible final finite block. In each full block split the natural-number indices into \(M_d=2^{d+2}\) infinite classes using residues modulo \(M_d\). Unite equal-index classes across the blocks. Choose one of the \(M_d\) resulting slices uniformly using the next \(d+2\) unused bits of \(x\). Add the slice to \(A(x)\) and remove its strict descendants before the next stage. Omit the finite block. The slices at a fixed stage are disjoint, and an added vertex has no descendant chosen at a later stage. Thus \(A(x)\) is an antichain.
+
+If a convex interval contains uncountably many vertices of a remaining depth list, it contains uncountably many whole \(\omega\)-blocks of that list. Its intersection with the list is convex, at most two full blocks are cut by its endpoints, and the union of countably many blocks and the finite tail is countable. Every slice therefore keeps uncountably many of its vertices.
+
+Fix \(J\) of type \(\omega_1\). Initially some depth \(e\) contains uncountably many vertices in \(J\), since the depths are countable in number. At a stage \(d<e\), conditional on a finite history in which uncountably many such vertices remain, at most one slice can reduce them to countably many. A depth-\(e\) vertex has at most one depth-\(d\) ancestor, so for any two different slices the union of their survivor sets is the entire current candidate set. Two countable sets cannot cover these candidates. On every history of choices before \(d\) with no earlier failure, the next slice is uniform and the probability of failure at \(d\) is at most \(M_d^{-1}\). The probability of a first failure before \(e\) is therefore at most \(\sum_{d<e}M_d^{-1}\leq1/2\). The event of no such failure is clopen, since it depends on finitely many bits. On it, every slice at stage \(e\) keeps uncountably many points in \(J\). Every uncountable subset of a well-order of type \(\omega_1\) has inherited type \(\omega_1\).
+\end{proof}
+
+\begin{lemma}\label{lem:random-countable}
+If the forest lies on a countable limit ordinal, there is a random antichain \(A(x)\), sampled from fair-coin bits, such that for every block \(J\) of its canonical partition into consecutive \(\omega\)-intervals, \(\otp(A(x)\cap J)=\omega\) on a Borel event of measure at least \(1/2\).
+\end{lemma}
+
+\begin{proof}
+Enumerate those blocks as \(J_i\), where the indices are distinct natural numbers. In each \(J_i\) choose an infinite antichain \(B_i\). Here is an elementary argument for this choice. Given an infinite set of vertices, successively choose a vertex and thin the infinite unused set so that all retained vertices are either comparable with it or all incomparable with it. Pass to the infinite subsequence of chosen vertices for which the same option was used. They are pairwise comparable or pairwise incomparable. The former would give an infinite branch, so the latter supplies \(B_i\).
+
+Independently mark each member of \(B_i\) with probability \(p_i=2^{-i-2}\), and mark no other vertex. Since there are countably many vertices, this can be implemented with disjoint finite groups of fair-coin bits. Put a marked vertex into \(A(x)\) if none of its strict ancestors is marked. This produces an antichain. Fix \(i\) and call \(v\in B_i\) available if no strict ancestor of \(v\) is marked. The ancestors form a chain meeting each \(B_j\) in at most one point. The union bound gives probability at least \(1-\sum_jp_j=1/2\) for availability of every \(v\in B_i\). Each tail of an enumeration of \(B_i\) consequently has probability at least \(1/2\) of containing an available vertex. By continuity from above the probability of infinitely many available vertices is at least \(1/2\).
+
+Availability in \(B_i\) depends only on the marks outside \(B_i\), since \(B_i\) is an antichain. Fix an outside outcome with infinitely many available vertices and enumerate them. The probability of missing the first \(m\) marks of any tail is \((1-p_i)^m\), so missing the whole tail has probability zero. The union of these null events over the tails is null. Fubini's theorem therefore gives probability at least \(1/2\) for infinitely many available and marked vertices in \(B_i\). They have inherited type \(\omega\) inside \(J_i\). The event is Borel because each individual mark and each individual availability test depends on finitely many bits, and the condition of infinitely many successes uses only countable unions and intersections.
+\end{proof}
+
+\section{Ordinal induction and finite gluing}
+
+\begin{lemma}\label{lem:powers}
+Every rayless graph on \(\omega^\gamma\) for \(0<\gamma<\omega_1\) has an independent set of full type. If \(\gamma\geq\omega_1\), the same conclusion holds provided \(|\omega^\gamma|<\cov(\Null)\).
+\end{lemma}
+
+\begin{proof}
+Use the normal forest of Lemma~\ref{lem:forest}. First suppose \(\gamma\geq\omega_1\) and fix the single random antichain \(A(x)\) of Lemma~\ref{lem:random-uncountable} on the whole forest. For each convex interval \(J\) of type \(\omega^\eta\) with \(\omega_1\leq\eta\leq\gamma\), use induction on \(\eta\) to construct a certificate for \(\otp(A(x)\cap J)=\omega^\eta\). We maintain \(\mu(D_J)\geq1/2\) and at most \(|J|\) exceptions. The base is Lemma~\ref{lem:random-uncountable}. Indeed, \(\omega^{\omega_1}=\omega_1\), since \(\omega^\eta\) is countable for every countable \(\eta\) by induction, and \(\omega^\eta\geq\eta\). Taking the supremum over \(\eta<\omega_1\) gives the identity.
+
+At a successor \(\eta=\zeta+1>\omega_1\), write \(J\) as \(\omega\) consecutive blocks of type \(\omega^\zeta\). At a limit \(\eta>\omega_1\), take the consecutive blocks of Lemma~\ref{lem:ordinal}(3), with all exponents at least \(\omega_1\). Apply Lemma~\ref{lem:tail} to the certificates of the blocks. Use its output \(D\) and take the union of its exceptions and all block exceptions. This adds at most the number of blocks to the sum of their cardinalities, so the new family has size at most \(|J|\). Outside the exceptions an outcome in \(D\) gives full type in unboundedly many blocks. In the successor case this yields order type at least \(\omega^\zeta\cdot\omega\). In the limit case the attained block types are cofinal in \(\omega^\eta\). As \(A(x)\cap J\subseteq J\), either lower bound is equality.
+
+If \(0<\gamma<\omega_1\), use the random antichain in Lemma~\ref{lem:random-countable} and the same induction starting at exponent \(1\). Use only intervals aligned to the canonical \(\omega\)-blocks. The block decompositions preserve alignment since every child type and every sum of earlier child types is a left multiple of \(\omega\). At limit stages above \(1\) the cofinal exponents can all be chosen positive. Each certificate now has at most countably many exceptions. A positive set still has a point after deleting a countable union of null sets, so this proves the countable case in ZFC.
+
+For the uncountable case we use the following consequence of the definition of \(\cov(\Null)\). A positive Borel set \(D\) contains a point outside the union of any family \(\mathcal E\) of fewer than \(\cov(\Null)\) null sets. Indeed, split one fair-coin real into countably many independent samples \(x_n\) by a bijection \(\omega\cong\omega\times\omega\). The event that every \(x_n\) misses \(D\) is null, since its probability is bounded by \((1-\mu(D))^m\) for each \(m\). Each event \(x_n\in E\), for \(E\in\mathcal E\), is null, as it is contained in the pullback of a Borel null superset of \(E\). Countable unions of null sets are null, so \(\aleph_0<\cov(\Null)\). The number of these events, together with the first one, is thus at most \(\max(\aleph_0,|\mathcal E|)<\cov(\Null)\). Some input real avoids them all, and then one \(x_n\) is in \(D\setminus\bigcup\mathcal E\). Apply this to the certificate for the whole interval.
+\end{proof}
+
+\begin{lemma}[Finite gluing]\label{lem:glue}
+Let \(I_0,\ldots,I_{m-1}\) be consecutive intervals of types \(\omega^{\gamma_i}\) with \(\gamma_i>0\) in the vertex order of a rooted forest. If each interval contains a full-type antichain, there is one antichain having full type in every interval.
+\end{lemma}
+
+\begin{proof}
+Restrict the ancestor order to the union of the given antichains. Each chain meets each of them at most once, so the restricted order is a forest of depth less than \(m\). Each nonroot has a finite linearly ordered predecessor set, and its greatest predecessor is its parent. By Lemma~\ref{lem:ordinal}(1), thin each interval's given antichain to a single depth in the restricted forest while preserving its type. Process those depths in increasing order. At the current depth, split each remaining assigned set into \(m+1\) disjoint full-type slices, using Lemma~\ref{lem:ordinal}(2). For each index, consider keeping all slices with that index and deleting their strict descendants from the later sets. There is at most one bad index per later set. Indeed, each vertex has at most one ancestor at the current depth, so the surviving sets for any two indices cover the original later set. Lemma~\ref{lem:ordinal}(1) applies to this cover by disjointizing the two survivor sets, then using monotonicity of inherited order type. Thus one of the two survivor sets has full type. There are fewer than \(m+1\) later sets, so choose a good index and perform its deletions. The union of all retained slices is an antichain with the required types.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+The ordinal \(0\) is immediate if included among limit ordinals. Otherwise write \(\alpha\) in Cantor normal form as a finite sum of infinite powers of \(\omega\), with repeated summands for the finite coefficients. The final exponent is positive since \(\alpha\) is a limit. Work in the normal forest of a rayless graph on \(\alpha\). In each successive summand the restricted comparability graph is rayless by Lemma~\ref{lem:forest}. Its cardinality is at most \(|\alpha|\), so Lemma~\ref{lem:powers} gives a full-type antichain for that summand. Lemma~\ref{lem:glue} joins these into one antichain having inherited order type \(\alpha\). It is independent in the original graph.
+\end{proof}
+
+\subsection*{Lean formalization}
+
+Theorem~\ref{thm:main}, including its consequence for limit ordinals below \(\omega_2\), was verified in \href{https://github.com/leanprover/lean4/releases/tag/v4.33.1}{Lean 4.33.1} using \href{https://github.com/leanprover-community/mathlib4/tree/v4.33.1}{Mathlib v4.33.1}. The proof is in \emph{Erdos601Theorem.lean} under the declaration \emph{Erdos601.\allowbreak null\_\allowbreak covering\_\allowbreak partition}. The axiom audit reports \emph{propext}, \emph{Classical.choice}, and \emph{Quot.sound}. The accompanying archive \emph{erdos-601-lean.zip} contains the sources and build instructions.
+
+At a limit exponent, the Lean proof recovers the full order type from nested initial blocks with cofinal exponents. The forcing argument for Corollary~\ref{cor:scale} appears in the next section.
+
+\section{The short-scale separation and the CH threshold}
+
+\begin{lemma}\label{lem:model}
+In the extension obtained by adding \(\aleph_2\) random reals over a model of CH, \(\domnum=\aleph_1<\cov(\Null)\).
+\end{lemma}
+
+\begin{proof}
+Use the measure algebra of the product of \(\omega_2\) copies of \(2^\omega\), formed from the product \(\sigma\)-algebra modulo null sets. An algebra element has a representative depending on countably many coordinates, since such measurable sets form a \(\sigma\)-algebra containing the finite-coordinate cylinders. The algebra is ccc: any antichain consists of positive measure events with pairwise null intersections, and for each \(n\geq1\) only finitely many can have measure at least \(1/n\). In particular the ground-model \(\aleph_1\) and \(\aleph_2\) are preserved.
+
+For a name \(\dot f\) for an element of \(\omega^\omega\), choose \(g(n)\) in the ground model so that the measure of the Boolean value of \(\dot f(n)>g(n)\) is less than \(2^{-n-1}\). This is possible because the values for \(\dot f(n)\) form a countable probability distribution. The measure of the Boolean limsup of these events is zero by the tail union bound, so the forcing gives \(\dot f\leq^* g\). A ground-model dominating family of size \(\aleph_1\) therefore remains dominating. No countable family dominates, by diagonalization: if its terms are \(g_i\), the function \(n\mapsto 1+\max_{i\leq n}g_i(n)\) is eventually above every term.
+
+To show the strict inequality for the covering number, suppose a positive condition forces that a family of \(\aleph_1\) null sets covers \(2^\omega\). Enlarge each member to a null \(G_\delta\) set and take a name for the resulting sequence of real codes. Each code name depends on countably many coordinates: for each digit use a countable maximal antichain deciding it, then take the union of the supports of the representatives of these Boolean values. Let \(S\) contain the supports of the condition and of every such code name. Since \(|S|\leq\aleph_1\), choose a coordinate \(\xi\in\omega_2\setminus S\).
+
+For completeness, the real at \(\xi\) avoids every one of the named sets below the given condition. Represent a name for a code as a Borel function of its coordinates in \(S\), using the countable deciding partitions for its digits. We may code a null \(G_\delta\) set as the intersection of open sets of measures at most \(2^{-n}\) for \(n<\omega\). Each open set is coded by a list of basic cylinders, so membership determined by such a code is a Borel relation, and the measure bounds on the open sets are Borel conditions on the code. For almost every outcome in a representative of the given condition, the code satisfies those bounds. For each such outcome, the section of the membership relation in coordinate \(\xi\) is null. Fubini's theorem, applied to the countably many coordinates on which this one name and the condition depend together with \(\xi\), shows that membership has Boolean value zero below the condition. This applies to every named set. The fresh real contradicts the claimed cover.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:scale}]
+A short scale is a dominating family of size \(\aleph_1\). Conversely, if \(\domnum=\aleph_1\), enumerate a dominating family as \((g_\xi:\xi<\omega_1)\). At each stage choose \(f_\xi\) eventually strictly above \(g_\xi\) and all earlier \(f_\eta\) by the countable diagonal construction in Lemma~\ref{lem:model}. This builds a short scale.
+
+For the positive model, use Lemma~\ref{lem:model} and Theorem~\ref{thm:main}. For the negative model, use the published theorem of Baumgartner and Larson~\cite{bl90}: under \(\Diamond_{\omega_1}\) there is a rayless graph on \(\threshold\) with no independent set of inherited order type \(\threshold\). Jensen's diamond holds in \(L\) and implies CH. Under CH, \(\domnum=\aleph_1\), hence the negative model also has a short scale.
+\end{proof}
+
+The proof supplies a universal positive relation in the random model, including for graphs created by the forcing, because the cardinal-invariant implication is a ZFC theorem applied inside that model. The model has \(\neg\mathrm{CH}\), since \(\cov(\Null)\leq 2^{\aleph_0}\). Under CH both \(\cov(\Null)\) and \(\domnum\) equal \(\aleph_1\). Thus the hypotheses of the null-covering theorem and of Larson's no-short-scale theorem are both unavailable under CH. The diamond theorem gives consistency of the negative relation with CH. The null-covering result leaves open the consistency of the positive relation with CH and whether CH implies the negative relation.
+
+\section{Relation to earlier work}
+
+The normal-tree reduction is a special case of Jung's normal spanning tree theorem, for which Diestel gives a modern treatment~\cite{diestel}. The cardinal-invariant calculations in Lemma~\ref{lem:model} are classical random-model facts; see, for example, Brendle and Switzer~\cite[Section~4.2]{bs}. The essential union used in Lemma~\ref{lem:tail} is a standard measure-algebra construction. The contribution studied here is the link between those measure facts and the order type of a single sampled antichain in a fixed ordinal graph.
+
+Larson's works~\cite{larson86,larson87,larson90,larson06} and the Baumgartner--Larson theorem~\cite{bl90} give the closest comparisons for the same path relation. The no-short-scale hypothesis in~\cite{larson86} is absent in the positive model of Corollary~\ref{cor:scale}. The Martin's axiom theorem in~\cite{larson90} has a conclusion phrased using the continuum; the present criterion uses its null covering number. Larson's GCH examples~\cite{larson87} concern higher cardinalities and are distinct from the threshold counterexample used above. Garti's consistency result~\cite{garti} and the related analysis of prediction by Garti and Shelah~\cite{gs} concern the path relation at the reverse product \(\omega^*\cdot\omega_1\). Those results use a different order type.
+
+The literature checked for this draft did not yield an earlier statement of the specific implication in Theorem~\ref{thm:main} or of Corollary~\ref{cor:scale} for \(\threshold\). This comparison is provisional. In particular, it does not establish priority for the implication or rule out an earlier argument in the complete Larson papers. The negative direction of Corollary~\ref{cor:scale} invokes the published 1990 theorem and its construction is outside the proof given here.
+
+\begin{thebibliography}{10}
+\setlength{\itemsep}{.45\itemsep}
+
+\bibitem{bl90} J. E. Baumgartner and J. A. Larson,
+\emph{A diamond example of an ordinal graph with no infinite paths},
+Ann. Pure Appl. Logic \textbf{47} (1990), 1--10.
+\href{https://doi.org/10.1016/0168-0072(90)90013-R}{DOI}.
+
+\bibitem{bs} J. Brendle and C. B. Switzer,
+\emph{Higher dimensional cardinal characteristics for sets of functions II},
+J. Symbolic Logic \textbf{88} (2023), 1421--1442.
+\href{https://doi.org/10.1017/jsl.2022.18}{DOI}.
+
+\bibitem{diestel} R. Diestel,
+\emph{A simple existence criterion for normal spanning trees in infinite graphs},
+\href{https://arxiv.org/abs/1202.4399}{arXiv:1202.4399}.
+
+\bibitem{ehm} P. Erd\H{o}s, A. Hajnal, and E. C. Milner,
+\emph{Set mappings and polarized partition relations},
+in \emph{Combinatorial Theory and Its Applications, I},
+Colloq. Math. Soc. J\'anos Bolyai \textbf{4}, North-Holland, 1970, pp. 327--363.
+\href{https://www.renyi.hu/~p_erdos/1970-19.pdf}{Author archive}.
+
+\bibitem{garti} S. Garti,
+\emph{Tiltan and graphs with no infinite paths},
+Period. Math. Hungar. \textbf{88} (2024), 137--147.
+\href{https://arxiv.org/abs/2302.09492}{arXiv:2302.09492}.
+
+\bibitem{gs} S. Garti and S. Shelah,
+\emph{Superclub, splitting, separating statements},
+Period. Math. Hungar.
+\href{https://doi.org/10.1007/s10998-025-00628-2}{DOI}.
+
+\bibitem{larson86} J. A. Larson,
+\emph{A consequence of no short scale for ordinal graphs with no infinite paths},
+J. London Math. Soc. (2) \textbf{33} (1986), 193--202.
+\href{https://doi.org/10.1112/jlms/s2-33.2.193}{DOI}.
+
+\bibitem{larson87} J. A. Larson,
+\emph{A GCH example of an ordinal graph with no infinite path},
+Trans. Amer. Math. Soc. \textbf{303} (1987), 383--393.
+\href{https://doi.org/10.1090/S0002-9947-1987-0896028-6}{DOI}.
+
+\bibitem{larson90} J. A. Larson,
+\emph{Martin's axiom and ordinal graphs: large independent sets or infinite paths},
+Ann. Pure Appl. Logic \textbf{47} (1990), 31--39.
+\href{https://doi.org/10.1016/0168-0072(90)90015-T}{DOI}.
+
+\bibitem{larson06} J. A. Larson,
+\emph{Partition relations on a plain product order type},
+Ann. Pure Appl. Logic \textbf{144} (2006), 117--125.
+\href{https://doi.org/10.1016/j.apal.2006.05.010}{DOI}.
+
+\end{thebibliography}
+\end{document}
