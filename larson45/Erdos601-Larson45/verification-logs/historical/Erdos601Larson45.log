@@ -1,1 +1,0 @@
-Erdos601Larson45.lean (Downloads) sha256 0f26ac459edece27 — checked 2026-12-11T05:27:36Z in isolation, -DwarningAsError=true, exit 0; axioms: propext, Classical.choice, Quot.sound for all printed declarations incl. larson_question_4_5
