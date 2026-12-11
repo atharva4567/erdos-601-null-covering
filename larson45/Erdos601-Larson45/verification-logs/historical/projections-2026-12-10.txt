@@ -1,0 +1,21 @@
+Erdos601Projections.lean verification log, 2026-12-10
+SHA-256: 530F47FB9506FE2B01988591AEB44D0C6A3540BCF64EBD2C5EBC5FF9B9683E43
+Environment: Lean 4.33.1, Mathlib environment at %TEMP%/erdos601-mathlib-4.33.1
+Command: lake env lean -DwarningAsError=true "Erdos601Projections.lean"
+Exit code: 0
+Axiom queries:
+  projection_identity      : propext, Classical.choice, Quot.sound
+  projection_compose       : propext, Classical.choice, Quot.sound
+  pull_residual_subset     : propext, Classical.choice, Quot.sound
+  subset_cone_minimals     : propext, Classical.choice, Quot.sound
+  common_refinement        : propext, Classical.choice, Quot.sound
+  descent                  : propext, Classical.choice, Quot.sound
+  lower_levels_small       : propext, Classical.choice, Quot.sound
+  cap_extraction           : propext, Classical.choice, Quot.sound
+  capped_card_le           : propext, Classical.choice, Quot.sound
+Scope: arbitrary partial orders whose closed ancestors are pairwise comparable,
+an arbitrary family of "small" sets closed under subsets and binary unions,
+and arbitrary indexed families of ordinals and sets. Not formalized: ordinal
+sums, the order types of specific ordinals, the CH-threshold witness theorem,
+the regular-cardinal factor law, the staircase counterexample, or any claim
+deciding an instance of Erdos 601.

@@ -1,0 +1,17 @@
+Verification of Erdos601ParallelAntichains.lean
+
+Lean 4.33.1
+Working directory: <user-home>/AppData/Local/Temp/erdos601-mathlib-4.33.1
+LEAN_PATH: erdos601-local-oleans under TEMP
+Command: lake env lean -DwarningAsError=true "<user-home>\Documents\erdos 602\Erdos601ParallelAntichains.lean"
+SHA-256: ADC9BE1A0DE90EFA2D0A91E08FE4C0829959BA6E1F61016DAB83B8EB9BF3DBC8
+Compiler exit code: 0
+
+'Erdos601.ParallelAntichains.parallel_antichains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.ParallelAntichains.ordinal_partition_of_no_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The second theorem concludes Partition (κ.ord * β) for the actual rayless
+graph and inherited-order definitions. The no-cover input is stated
+explicitly on β, with finite omissions and labels of cardinality at most κ.
+The separate reduced-product calculations and diamond constructions are
+written mathematics.

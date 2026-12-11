@@ -1,0 +1,93 @@
+Erdos601 Larson 4.5: fresh rebuild of the local import closure.
+UTC start: 2026-12-11T06:02:11.8250317Z
+Mathlib commit: 0df444a360eaa60ab8c11dca51a86af692955474
+Lean version: Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Only prebuilt Mathlib and its third-party dependencies are reused. No old project .olean files are on LEAN_PATH.
+Local sources in topological order:
+Erdos601RankConcentration
+Erdos601Graph
+Erdos601NullCovering
+Erdos601OmissionProtection
+Erdos601ParallelAntichains
+Erdos601OrdinalCoverDescent
+Erdos601Larson45
+=== Erdos601RankConcentration === SHA-256: 6D633AADB3EFE46F3FAA6AB1C4BAEA79046EE89A5BF64376ED2A014CCDCC4D3A | lean --root=. -DwarningAsError=true -o <fresh>/Erdos601RankConcentration.olean Erdos601RankConcentration.lean
+'Erdos601.RankConcentration.rank_preserving_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.RankConcentration.rank_lt_of_short_ordinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.RankConcentration.rank_preserving_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0
+=== Erdos601Graph === SHA-256: C7A23BBA38BDA268CB9EA3F33033B8031CBBF01A65CE0E51E7EF1539D2A650E6 | lean --root=. -DwarningAsError=true -o <fresh>/Erdos601Graph.olean Erdos601Graph.lean
+'Erdos601.exists_normal_spanning_path_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.exists_normal_rayless_comparability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.partition_omega_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.infinite_independent_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0
+=== Erdos601NullCovering === SHA-256: 150E8C6E578F538D9ABAEF8556A341899F123EF5D14AB889DBE1B2B64F20078E | lean --root=. -DwarningAsError=true -o <fresh>/Erdos601NullCovering.olean Erdos601NullCovering.lean
+'Erdos601.essential_tail_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.aggregate_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.depth_selection_antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.uncountable_survivors_of_disjoint_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.measure_avoiding_dyadic_failures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.fairCantor_unique_extension_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.cantor_positive_certificate_has_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.aleph0_lt_fairCantorCovNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.cantor_positive_set_avoids_small_null_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.wellFounded_null_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.NullCertificate.exists_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.fullType_of_cofinal_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.fullType_of_cofinal_successor_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.omega_power_binary_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.omega_power_finite_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.omegaSlice_full_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.uncountable_inter_omegaSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0
+=== Erdos601OmissionProtection === SHA-256: 50075DCF505C4586ED9F5093205188628D133CFEDAB0F8B513D59276AEFA2A27 | lean --root=. -DwarningAsError=true -o <fresh>/Erdos601OmissionProtection.olean Erdos601OmissionProtection.lean
+'Erdos601.OmissionProtection.omissions_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.OmissionProtection.no_cover_iff_protection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0
+=== Erdos601ParallelAntichains === SHA-256: FF352859D967F444541E694B3D65D015DB5667C09DBEB8664E66C797D87C3A17 | lean --root=. -DwarningAsError=true -o <fresh>/Erdos601ParallelAntichains.olean Erdos601ParallelAntichains.lean
+'Erdos601.ParallelAntichains.parallel_antichains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.ParallelAntichains.parallel_free_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.ParallelAntichains.ordinal_free_of_no_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.ParallelAntichains.bad_finite_map_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.ParallelAntichains.ordinal_partition_of_no_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0
+=== Erdos601OrdinalCoverDescent === SHA-256: 28EC10A1BB463FFCEBDA356EA1BBA197D72E0AA2848EBDFF6B1D20356B53C4AB | lean --root=. -DwarningAsError=true -o <fresh>/Erdos601OrdinalCoverDescent.olean Erdos601OrdinalCoverDescent.lean
+'Erdos601.OrdinalCoverDescent.actual_cover_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.OrdinalCoverDescent.actual_cover_rank_of_regular_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos601.OrdinalCoverDescent.no_cover_at_short_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.OrdinalCoverDescent.short_exponent_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.OrdinalCoverDescent.no_cover_at_singular_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.OrdinalCoverDescent.singular_endpoint_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0
+=== Erdos601Larson45 === SHA-256: 0F26AC459EDECE27D1BF0F856BA1E313633B3B99E8DAD4EA2AFDD44ECA787886 | lean --root=. -DwarningAsError=true -o <fresh>/Erdos601Larson45.olean Erdos601Larson45.lean
+'Erdos601.RankConcentration.rank_lt_profileHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.RankConcentration.profileHeight_lt_succ_ord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.RankConcentration.profileHeight_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.RankConcentration.profileHeight_succ_lt_succ_ord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.IsolatedAudit.noCoverOfBoundedRanks' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Erdos601.Larson45.larson_question_4_5.{u} : 2 ^ ℵ_ 1 = ℵ_ 2 →
+  ∃ α, ω_ 2 ^ (ω_ 1 + 2) < α ∧ α < ω_ 3 ∧ Partition α :=
+fun arithmetic =>
+  let κ := ℵ_ 2;
+  let μ := ℵ_ 1;
+  let this := { out := aleph0_lt_aleph_one };
+  let I := IsolatedAudit.smallIdeal alephOne_regular (mk_ord_toType μ);
+  have inf := LE.le.trans (LT.lt.le aleph0_lt_aleph_one) (LT.lt.le alephOne_lt_alephTwo);
+  have powers := Eq.mpr (id (congrArg (fun _a => κ ^ _a = κ) (mk_ord_toType μ))) (kappa_pow_alephOne arithmetic);
+  have bounded := fun b hb => profileHeight_lt_succ_ord I inf powers hb;
+  have lo := Eq.symm alephTwo_succ_ord ▸ larson_lower_exponent_lt;
+  Exists.casesOn (boundedHeightClosure inf (profileHeight I) bounded (ω_ 1 + 2) lo) fun d h =>
+    And.casesOn h fun hdlo right =>
+      And.casesOn right fun hdhi right =>
+        Exists.casesOn right fun b h =>
+          And.casesOn h fun hcof hheight =>
+            have hd := LT.lt.ne' (LE.le.trans_lt zero_le hdlo);
+            have noCover :=
+              IsolatedAudit.noCoverOfBoundedRanks alephTwo_regular alephOne_regular alephOne_lt_alephTwo d hd b hcof
+                (fun n f => LT.lt.trans (rank_lt_profileHeight I f) (hheight n)) (LT.lt.le aleph0_lt_aleph_one);
+            partition_at_witness hdlo (alephTwo_succ_ord ▸ hdhi) noCover
+'Erdos601.Larson45.larson_question_4_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0

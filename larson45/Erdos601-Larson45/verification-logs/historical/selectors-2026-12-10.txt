@@ -1,0 +1,14 @@
+Erdos601Selectors.lean verification log, 2026-12-10
+SHA-256: E5C7F7284ECB4978CE9F8957BE727C13BDC823F80EE25CDECFF9DD5BA260FFC7
+Command (from the Mathlib 4.33.1 project directory):
+  lake env lean -DwarningAsError=true "Erdos601Selectors.lean"
+Result: exit code 0, no warnings.
+Axioms:
+  CofiniteCover.restrict, CofiniteCover.blockwise, CofiniteCover.reindex,
+  card_le_of_cover, avoid_antitone, avoid_columns: propext, Classical.choice, Quot.sound
+  extend_meets: propext, Quot.sound
+  selector_avoids: none
+Scope: set-theoretic bookkeeping only (cofinite-cover restriction, concatenation,
+reindexing; cardinal counting core of the block and scale lemmas; abstract
+selector-avoiding patterns; finite-extension density). No order types,
+Milner-Rado covers, row tests, Baire category or Erdos 601 statement formalized.

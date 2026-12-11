@@ -1,0 +1,26 @@
+Verification of Erdos601Signatures.lean
+
+Source SHA-256
+73E379C3FC1A911044D1D2763A4E19E419191552724346E9DE8272834936B4DA
+
+Lean version in the existing environment: 4.33.1
+Working directory: <user-home>/AppData/Local/Temp/erdos601-mathlib-4.33.1
+Command: lake env lean -DwarningAsError=true "<user-home>\Documents\erdos 602\Erdos601Signatures.lean"
+
+Final compiler exit code: 0
+Final compiler output
+
+'Erdos601.Signatures.prefixFree_preimage_antichain' does not depend on any axioms
+'Erdos601.Signatures.rayless_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.Signatures.staircase_antichain' depends on axioms: [propext]
+'Erdos601.Signatures.incidence_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.Signatures.subset_destructive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.Signatures.level_residual_subset' does not depend on any axioms
+'Erdos601.Signatures.maximal_family_union_not_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Scope
+All statements are about an arbitrary partial order (with comparable ancestors where stated)
+and an arbitrary family of "small" sets closed under subsets and binary unions.
+This compilation does not verify any ordinal arithmetic: not the selection lemmas,
+not the transfer formula or the (Sigma) lemma, not the incompressibility theorem,
+and not any decision of Erdos Problem 601.

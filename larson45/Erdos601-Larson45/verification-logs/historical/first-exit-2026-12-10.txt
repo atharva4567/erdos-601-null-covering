@@ -1,0 +1,17 @@
+Erdos601FirstExit.lean verification log, 2026-12-10
+SHA-256: AAD9E71E19D85C1ABF70B9B5923BF8AD006082758915F6F65D3F7F785B962D0B
+Command (from the Mathlib 4.33.1 project directory):
+  lake env lean -DwarningAsError=true "Erdos601FirstExit.lean"
+Result: exit code 0, no warnings.
+Axioms:
+  kanc_eq_of_le: propext, Quot.sound
+  fibers_anticomplete: propext, Quot.sound
+  antichain_of_fiberwise: propext, Classical.choice, Quot.sound
+  residual_level_iff: propext, Quot.sound
+  fullcone_mem: propext, Classical.choice, Quot.sound
+  no_disjoint_destructive: propext, Classical.choice, Quot.sound
+  union_passes_iff: propext, Classical.choice, Quot.sound
+Scope: abstract order-theoretic lemmas (first-exit invariance, anticomplete fibers,
+fiberwise antichain assembly, residuals of levels of a downward-closed set, full-cone
+vertices in destructive level subsets, stacking, countably prime union criterion).
+No ordinal arithmetic, row test, or statement about Erdos 601 itself is formalized.

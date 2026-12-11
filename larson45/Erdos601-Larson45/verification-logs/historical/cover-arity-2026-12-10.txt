@@ -1,0 +1,25 @@
+Verification of Erdos601CoverArity.lean
+
+Source SHA-256
+A256480B40C2FC05BB9EA4E99C7EC6CB951708D86A14F0AA899C58FA3DB416F2
+
+Lean version in the existing environment: 4.33.1
+Working directory: <user-home>/AppData/Local/Temp/erdos601-mathlib-4.33.1
+LEAN_PATH: the existing erdos601-local-oleans directory under TEMP
+Command: lake env lean -DwarningAsError=true "<user-home>\Documents\erdos 602\Erdos601CoverArity.lean"
+
+Final compiler exit code: 0
+Final compiler output, transcribed from the completed tool invocation
+
+'Erdos601.CoverArity.combine_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.CoverArity.bounded_matching_transversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.CoverArity.protector_of_cover_arity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.CoverArity.hereditary_protector_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Scope
+The grouped-cover theorem assumes an actual ambient omega power and actual omission covers.
+The protector bound assumes the stated covering-arity bound and contact-width bound.
+The hereditary theorem assumes explicitly that every full restriction supplies a legal destructive witness.
+This compilation does not verify the graph-theoretic derivation of that hereditary hypothesis,
+the full singular endpoint normalization, the ordinal multiplication formula, the test forest,
+or a classification theorem for Erdos Problem 601.

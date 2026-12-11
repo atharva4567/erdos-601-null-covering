@@ -1,0 +1,6 @@
+Erdos601ClosureExponent.lean sha256 8dc6ccce7b9b77dc — 2026-12-11T05:22:18Z — lean -DwarningAsError=true
+'Erdos601.ClosureExponent.no_cover_at_closed_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.ClosureExponent.closed_exponent_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.ClosureExponent.iterationLimit_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.ClosureExponent.iteration_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

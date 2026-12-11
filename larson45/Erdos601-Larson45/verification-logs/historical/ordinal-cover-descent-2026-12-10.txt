@@ -1,0 +1,17 @@
+Verification of Erdos601OrdinalCoverDescent.lean
+
+Lean 4.33.1 with Mathlib v4.33.1
+Working directory: <user-home>/AppData/Local/Temp/erdos601-mathlib-4.33.1
+LEAN_PATH: erdos601-local-oleans under TEMP
+Command: lake env lean -DwarningAsError=true "<user-home>\Documents\erdos 602\Erdos601OrdinalCoverDescent.lean"
+SHA-256: CA6741B328B3E6C19F62BFB5B4A3C99AC27DB8846620B58B4C60EFEA46DA4C58
+Compiler exit code: 0
+
+'Erdos601.OrdinalCoverDescent.actual_cover_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.OrdinalCoverDescent.no_cover_at_singular_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.OrdinalCoverDescent.singular_endpoint_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The first theorem is the ordinal lower bound for an actual ideal cover by
+pieces of an ordinal power. The second denies a cofinite smaller-piece cover
+at the endpoint under the regular label and power-bound hypotheses. The
+third combines both with the parallel antichain theorem for Partition.

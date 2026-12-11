@@ -1,0 +1,26 @@
+Verification of arithmetic-free singular-cardinal powers
+
+Lean 4.33.1 with Mathlib v4.33.1
+Working directory: <user-home>/AppData/Local/Temp/erdos601-mathlib-4.33.1
+LEAN_PATH: erdos601-duality-oleans and erdos601-local-oleans under TEMP
+Options: --root="<user-home>\Documents\erdos 602" -DwarningAsError=true
+
+Erdos601RankConcentration.lean
+SHA-256: 6D633AADB3EFE46F3FAA6AB1C4BAEA79046EE89A5BF64376ED2A014CCDCC4D3A
+Compiler exit code: 0
+'Erdos601.RankConcentration.rank_preserving_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.RankConcentration.rank_lt_of_short_ordinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.RankConcentration.rank_preserving_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Erdos601OrdinalCoverDescent.lean
+SHA-256: C2338464A40CDAA54042E97CCFCFC385EC74A0FC131C2F493EB180732B1DD281
+Compiler exit code: 0
+'Erdos601.OrdinalCoverDescent.actual_cover_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.OrdinalCoverDescent.no_cover_at_short_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.OrdinalCoverDescent.short_exponent_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.OrdinalCoverDescent.no_cover_at_singular_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.OrdinalCoverDescent.singular_endpoint_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The no-cover result permits omissions smaller than the test arity. Its graph
+corollary concludes Partition on the actual ordinal power. Assembly through
+base-cardinal normal forms and the smaller-cardinal remainder is written.

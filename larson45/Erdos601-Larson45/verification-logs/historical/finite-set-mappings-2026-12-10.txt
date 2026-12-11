@@ -1,0 +1,28 @@
+Verification of the finite set-mapping duality and the retained graph implication
+
+Lean 4.33.1 with Mathlib v4.33.1
+Working directory: <user-home>/AppData/Local/Temp/erdos601-mathlib-4.33.1
+LEAN_PATH: erdos601-duality-oleans and erdos601-local-oleans under TEMP
+Command: lake env lean --root=<workspace> -o <fresh olean> -DwarningAsError=true <workspace file>
+
+Erdos601ParallelAntichains.lean
+SHA-256: FF352859D967F444541E694B3D65D015DB5667C09DBEB8664E66C797D87C3A17
+Compiler exit code: 0
+
+'Erdos601.ParallelAntichains.parallel_antichains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.ParallelAntichains.parallel_free_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.ParallelAntichains.ordinal_free_of_no_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.ParallelAntichains.bad_finite_map_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.ParallelAntichains.ordinal_partition_of_no_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Erdos601FiniteSetMappings.lean
+SHA-256: D40238AC02AD8E9970363A7E190FDD0BD5D33CE8592FE4FC1CF29CB700C2BD2B
+Compiler exit code: 0
+
+'Erdos601.FiniteSetMappings.order_finite_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.FiniteSetMappings.level_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601.FiniteSetMappings.no_cover_iff_full_free_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Erdos601OrdinalCoverDescent.lean was rechecked against the freshly compiled
+parallel-antichain module with the same warning policy. It exited 0, and all
+three axiom results match ordinal-cover-descent-2026-12-10.txt.
